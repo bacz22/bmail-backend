@@ -1,0 +1,42 @@
+server:
+  port: 8087
+  servlet:
+    context-path: /bmail
+spring:
+  application:
+    name: bmail
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/bmail
+    username: root
+    password: bac22111
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: accclans1@gmail.com
+    password: vrkktuabvnunezwd
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+
+  liquibase:
+    enabled: true
+    change-log: classpath:/db/changelog/db.changelog-master.xml
+
+jwt:
+  secret-key: aPKXzTiHNcFUJloFeNdIPC3oZcUZFk7f15ssPeuY1hLXKqTT9A6nOTdM0j+NolWszw2bJogQZelniQtrVdGNfA==
